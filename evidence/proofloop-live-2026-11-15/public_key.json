@@ -1,0 +1,6 @@
+{
+  "algorithm": "Ed25519",
+  "fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d",
+  "public_key_b64": "b6hfA2rpAdV29FOdhNXGkk4t91mCV0AnfFYwq0HO0R8=",
+  "trust": "compare only; pin the key from https://cainstudio.online/keystone/public-key"
+}

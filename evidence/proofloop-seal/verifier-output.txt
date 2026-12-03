@@ -1,0 +1,6 @@
+PASS  record hash
+PASS  record signature (pinned key)
+PASS  RFC 6962 inclusion in the tree head's root
+PASS  tree head hash + signature (pinned key)
+INFO  quorum anchor: cluster cain-mr-02 sequence 1762996 names this root (verify its replica signatures with the Quorum-QaaS verifier)
+RESULT: RECORD IS IN THE SIGNED TREE

@@ -1,0 +1,30 @@
+[
+ {
+  "at": "2026-11-07T18:34:19Z",
+  "consecutive_verified_days": 1,
+  "date": "2026-11-07",
+  "failed_checks": [],
+  "how": "curl -fsSLO https://cainstudio.online/verify_proofloop.py && python3 -I verify_proofloop.py --json",
+  "linkedin_draft": "Day 1: a fresh machine ran our one-command check again today. PROOFLOOP VERIFIED: 7/7 in 2.7 s, no account, no contact with us. Run it yourself: curl -fsSLO https://cainstudio.online/verify_proofloop.py && python3 -I verify_proofloop.py --json",
+  "passed": 7,
+  "record": "ks-20261105T225548Z-4f35c76d",
+  "seconds": 2.7,
+  "total": 7,
+  "verdict": "VERIFIED",
+  "verifier_sha256": "d37e16d93e990899949126298c4a1dbba4e94f51d51ec69c35d0687d704ca868"
+ },
+ {
+  "at": "2026-11-08T00:02:05Z",
+  "consecutive_verified_days": 2,
+  "date": "2026-11-08",
+  "failed_checks": [],
+  "how": "curl -fsSLO https://cainstudio.online/verify_proofloop.py && python3 -I verify_proofloop.py --json",
+  "linkedin_draft": "Day 2: a fresh machine ran our one-command check again today. PROOFLOOP VERIFIED: 7/7 in 2.5 s, no account, no contact with us. Run it yourself: curl -fsSLO https://cainstudio.online/verify_proofloop.py && python3 -I verify_proofloop.py --json",
+  "passed": 7,
+  "record": "ks-20261105T225548Z-4f35c76d",
+  "seconds": 2.5,
+  "total": 7,
+  "verdict": "VERIFIED",
+  "verifier_sha256": "d37e16d93e990899949126298c4a1dbba4e94f51d51ec69c35d0687d704ca868"
+ }
+]

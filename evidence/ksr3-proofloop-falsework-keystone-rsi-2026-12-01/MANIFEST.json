@@ -1,0 +1,21 @@
+{
+  "schema": "cain42.omega_inf2.manifest.v1",
+  "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+  "study": "KSR-3",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "generated_at": "2026-12-01T17:26:22Z",
+  "merkle_root": "3dc37f822cfcac8ef5ea219ce8115a771110527b473937f1f774f61907478591",
+  "public_key_hex": "abb08ee9f2a9c290b2acceb2206187d492494bfb6194dd5bb623ac449da49aeb",
+  "files": {
+    "GOVERNED_LEDGER.json": "d1db7634c8dac38394af45a590b656e321b925b51f95eb9015ed1b083798d1c8",
+    "KSR_3_REPORT.json": "9a097a7f0f47e892498e5a844fe4d65439d56afc8c4b3164d3064f78f12a2eeb",
+    "KSR_3_ROWS.json": "4f9158f94355578fa0b4d81c5bdff21c188c1d71f256b1113991f66f84f8a84e",
+    "LIMITATIONS.md": "cb2b4de70a06548fd34982aea78f4d068e5af270867065c526a3880181f0da2d",
+    "PREREGISTRATION.json": "e27da23439ceb391ce4c047340d94971877c62097084b23a15f984fa678ec5b3",
+    "SALTS_REVEALED.json": "3e9d2d1b755e25ed60e052c2ca6fead766da25343f15c419cc09a0b35e1abb36",
+    "SOURCE_PROVENANCE.json": "d9b941b3c3a6052bbcd76f24ee943c265042eeac4d80e51b00249ea2e21cdce2",
+    "verify_ksr_3_offline.py": "efcea8542d495b80cee85609c1c74347f5a04a3d65df0709589b133ea625d59b"
+  },
+  "signature_hex": "4cdceee6800a48b73892712ea0322ef96c854d4754d6373b5ea1b789f52e9eaa78e73ee9719a8eda6261873734edac356dbd4069e4f2a0fa0c0cdb1652c74a05"
+}

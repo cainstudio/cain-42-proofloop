@@ -1,0 +1,118 @@
+{
+  "ai_fixes": {
+    "FIX_FAILS": 1,
+    "FIX_HOLDS": 2,
+    "UNPROVEN": 2,
+    "total": 5
+  },
+  "by_check": {
+    "buffer_overflow": {
+      "attacked": 2,
+      "confirmed": 2
+    },
+    "command_injection": {
+      "attacked": 10,
+      "confirmed": 10
+    },
+    "format_string": {
+      "attacked": 1,
+      "confirmed": 1
+    },
+    "sql_injection": {
+      "attacked": 2,
+      "confirmed": 2
+    },
+    "ssrf": {
+      "attacked": 4,
+      "confirmed": 4
+    }
+  },
+  "by_language": {
+    "c": {
+      "attacked": 2,
+      "confirm_rate": 1.0,
+      "confirmed": 2,
+      "findings": 2,
+      "median_scan_ms": 101,
+      "median_total_ms": 1709,
+      "median_witness_ms": 1607,
+      "runs": 2,
+      "timed_runs": 2
+    },
+    "cpp": {
+      "attacked": 1,
+      "confirm_rate": 1.0,
+      "confirmed": 1,
+      "findings": 1,
+      "median_scan_ms": 84,
+      "median_total_ms": 1795,
+      "median_witness_ms": 1710,
+      "runs": 1,
+      "timed_runs": 1
+    },
+    "go": {
+      "attacked": 4,
+      "confirm_rate": 1.0,
+      "confirmed": 4,
+      "findings": 4,
+      "median_scan_ms": 84,
+      "median_total_ms": 59782,
+      "median_witness_ms": 59424,
+      "runs": 4,
+      "timed_runs": 4
+    },
+    "java": {
+      "attacked": 2,
+      "confirm_rate": 1.0,
+      "confirmed": 2,
+      "findings": 2,
+      "median_scan_ms": 69,
+      "median_total_ms": 1667,
+      "median_witness_ms": 1600,
+      "runs": 2,
+      "timed_runs": 2
+    },
+    "javascript": {
+      "attacked": 3,
+      "confirm_rate": 1.0,
+      "confirmed": 3,
+      "findings": 3,
+      "median_scan_ms": 263,
+      "median_total_ms": 1714,
+      "median_witness_ms": 1478,
+      "runs": 3,
+      "timed_runs": 3
+    },
+    "python": {
+      "attacked": 3,
+      "confirm_rate": 1.0,
+      "confirmed": 3,
+      "findings": 3,
+      "median_scan_ms": 286,
+      "median_total_ms": 727,
+      "median_witness_ms": 439,
+      "runs": 3,
+      "timed_runs": 3
+    },
+    "typescript": {
+      "attacked": 4,
+      "confirm_rate": 1.0,
+      "confirmed": 4,
+      "findings": 4,
+      "median_scan_ms": 212,
+      "median_total_ms": 1050,
+      "median_witness_ms": 823,
+      "runs": 4,
+      "timed_runs": 4
+    }
+  },
+  "caveat": "counts every run, including the curated samples, which are written to be exploitable; this measures the live system, not precision on real-world code",
+  "records": 25,
+  "reference_fixes": {
+    "FIX_FAILS": 0,
+    "FIX_HOLDS": 1,
+    "UNPROVEN": 0,
+    "total": 1
+  },
+  "schema": "cain42.proofloop.live.metrics.v1"
+}

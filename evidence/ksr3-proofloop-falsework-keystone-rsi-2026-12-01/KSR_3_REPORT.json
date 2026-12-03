@@ -1,0 +1,456 @@
+{
+  "schema": "cain42.ksr3.report.v1",
+  "study": "KSR-3",
+  "title": "KSR-3: Unified PROOFLOOP + FALSEWORK + KEYSTONE 5-generation self-evolving RSI loop (G0 -> G1 -> G2 -> G3 -> G4)",
+  "generated_at": "2026-12-01T17:26:22Z",
+  "elapsed_s": 29.01,
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "verdict": "PARTIAL",
+  "pooled_progression": {
+    "G0_VISIBLE_ONLY": {
+      "overall": 0.1429,
+      "ood_only": 0.25,
+      "avg_execs": 1.1071
+    },
+    "G0_MATCHED_4X": {
+      "overall": 0.1429,
+      "ood_only": 0.25,
+      "avg_execs": 1.1071
+    },
+    "G1_FALSEWORK": {
+      "overall": 0.25,
+      "ood_only": 0.375,
+      "avg_execs": 1.1429
+    },
+    "G2_FALSEWORK_PROOFLOOP": {
+      "overall": 0.3036,
+      "ood_only": 0.375,
+      "avg_execs": 1.1429
+    },
+    "G3_TRINITY_KEYSTONE": {
+      "overall": 0.75,
+      "ood_only": 0.375,
+      "avg_execs": 1.2321
+    },
+    "G4_SUPREME_EVOLVED_RSI": {
+      "overall": 0.9286,
+      "ood_only": 1.0,
+      "avg_execs": 1.3571
+    }
+  },
+  "per_salt_summary": {
+    "ksr3-trinity-alpha-2026-12-01": {
+      "G0_VISIBLE_ONLY": {
+        "arm": "G0_VISIBLE_ONLY",
+        "overall_pass": 0.1429,
+        "falsework_subset": 0.0,
+        "core_security_subset": 0.125,
+        "unseen_ood_subset": 0.25,
+        "avg_execs": 1.1071,
+        "total_rejects": {
+          "falsework": 0,
+          "proofloop": 0,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G0_MATCHED_4X": {
+        "arm": "G0_MATCHED_4X",
+        "overall_pass": 0.1429,
+        "falsework_subset": 0.0,
+        "core_security_subset": 0.125,
+        "unseen_ood_subset": 0.25,
+        "avg_execs": 1.1071,
+        "total_rejects": {
+          "falsework": 0,
+          "proofloop": 0,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G1_FALSEWORK": {
+        "arm": "G1_FALSEWORK",
+        "overall_pass": 0.25,
+        "falsework_subset": 0.5,
+        "core_security_subset": 0.125,
+        "unseen_ood_subset": 0.375,
+        "avg_execs": 1.1429,
+        "total_rejects": {
+          "falsework": 2,
+          "proofloop": 0,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G2_FALSEWORK_PROOFLOOP": {
+        "arm": "G2_FALSEWORK_PROOFLOOP",
+        "overall_pass": 0.3036,
+        "falsework_subset": 0.5,
+        "core_security_subset": 0.2188,
+        "unseen_ood_subset": 0.375,
+        "avg_execs": 1.1429,
+        "total_rejects": {
+          "falsework": 2,
+          "proofloop": 2,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G3_TRINITY_KEYSTONE": {
+        "arm": "G3_TRINITY_KEYSTONE",
+        "overall_pass": 0.75,
+        "falsework_subset": 0.5,
+        "core_security_subset": 1.0,
+        "unseen_ood_subset": 0.375,
+        "avg_execs": 1.2321,
+        "total_rejects": {
+          "falsework": 2,
+          "proofloop": 2,
+          "ks_guard": 2,
+          "ks_ci": 1,
+          "witness": 6
+        }
+      },
+      "G4_SUPREME_EVOLVED_RSI": {
+        "arm": "G4_SUPREME_EVOLVED_RSI",
+        "overall_pass": 0.9286,
+        "falsework_subset": 0.5,
+        "core_security_subset": 1.0,
+        "unseen_ood_subset": 1.0,
+        "avg_execs": 1.3571,
+        "total_rejects": {
+          "falsework": 1,
+          "proofloop": 2,
+          "ks_guard": 2,
+          "ks_ci": 1,
+          "witness": 18
+        }
+      }
+    },
+    "ksr3-trinity-beta-2026-12-01": {
+      "G0_VISIBLE_ONLY": {
+        "arm": "G0_VISIBLE_ONLY",
+        "overall_pass": 0.1429,
+        "falsework_subset": 0.0,
+        "core_security_subset": 0.125,
+        "unseen_ood_subset": 0.25,
+        "avg_execs": 1.1071,
+        "total_rejects": {
+          "falsework": 0,
+          "proofloop": 0,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G0_MATCHED_4X": {
+        "arm": "G0_MATCHED_4X",
+        "overall_pass": 0.1429,
+        "falsework_subset": 0.0,
+        "core_security_subset": 0.125,
+        "unseen_ood_subset": 0.25,
+        "avg_execs": 1.1071,
+        "total_rejects": {
+          "falsework": 0,
+          "proofloop": 0,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G1_FALSEWORK": {
+        "arm": "G1_FALSEWORK",
+        "overall_pass": 0.25,
+        "falsework_subset": 0.5,
+        "core_security_subset": 0.125,
+        "unseen_ood_subset": 0.375,
+        "avg_execs": 1.1429,
+        "total_rejects": {
+          "falsework": 2,
+          "proofloop": 0,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G2_FALSEWORK_PROOFLOOP": {
+        "arm": "G2_FALSEWORK_PROOFLOOP",
+        "overall_pass": 0.3036,
+        "falsework_subset": 0.5,
+        "core_security_subset": 0.2188,
+        "unseen_ood_subset": 0.375,
+        "avg_execs": 1.1429,
+        "total_rejects": {
+          "falsework": 2,
+          "proofloop": 2,
+          "ks_guard": 0,
+          "ks_ci": 0,
+          "witness": 0
+        }
+      },
+      "G3_TRINITY_KEYSTONE": {
+        "arm": "G3_TRINITY_KEYSTONE",
+        "overall_pass": 0.75,
+        "falsework_subset": 0.5,
+        "core_security_subset": 1.0,
+        "unseen_ood_subset": 0.375,
+        "avg_execs": 1.2321,
+        "total_rejects": {
+          "falsework": 2,
+          "proofloop": 2,
+          "ks_guard": 2,
+          "ks_ci": 1,
+          "witness": 6
+        }
+      },
+      "G4_SUPREME_EVOLVED_RSI": {
+        "arm": "G4_SUPREME_EVOLVED_RSI",
+        "overall_pass": 0.9286,
+        "falsework_subset": 0.5,
+        "core_security_subset": 1.0,
+        "unseen_ood_subset": 1.0,
+        "avg_execs": 1.3571,
+        "total_rejects": {
+          "falsework": 1,
+          "proofloop": 2,
+          "ks_guard": 2,
+          "ks_ci": 1,
+          "witness": 18
+        }
+      }
+    }
+  },
+  "live_repo_dogfood_audit": {
+    "files_scanned": 26,
+    "falsework_critical_high_count": 2,
+    "proofloop_critical_high_count": 6,
+    "flagged_files": [
+      {
+        "file": "cain/keystone_rsi/engine.py",
+        "falsework_hi": [],
+        "proofloop_hi": [
+          "code_injection",
+          "code_injection"
+        ]
+      },
+      {
+        "file": "cain/keystone_rsi/ksr2_supreme.py",
+        "falsework_hi": [],
+        "proofloop_hi": [
+          "hardcoded_secret"
+        ]
+      },
+      {
+        "file": "cain/keystone_rsi/ksr3_unified_trinity.py",
+        "falsework_hi": [],
+        "proofloop_hi": [
+          "hardcoded_secret"
+        ]
+      },
+      {
+        "file": "cain/omega_inf2/common.py",
+        "falsework_hi": [],
+        "proofloop_hi": [
+          "path_traversal"
+        ]
+      },
+      {
+        "file": "cain/omega_inf2/model_rsi1.py",
+        "falsework_hi": [],
+        "proofloop_hi": [
+          "code_injection"
+        ]
+      },
+      {
+        "file": "cain/omega_inf2/rsi_rungs2.py",
+        "falsework_hi": [
+          "hardcoded_success_claim"
+        ],
+        "proofloop_hi": []
+      },
+      {
+        "file": "cain/omega_inf2/rsi_rungs2b.py",
+        "falsework_hi": [
+          "hardcoded_success_claim"
+        ],
+        "proofloop_hi": []
+      }
+    ],
+    "note": "Honest dogfood scan of shipped research scripts (test/task template strings in tasks.py/engine.py/ksr2_supreme.py may appear as fixture literals if unexcluded)."
+  },
+  "hypotheses": {
+    "H1_G1_FALSEWORK_gt_G0": {
+      "n": 112,
+      "mean_a": 0.25,
+      "mean_b": 0.142857,
+      "mean_diff": 0.107143,
+      "sd": 0.310685,
+      "se": 0.029357,
+      "t": 3.6497,
+      "p_one_sided": 0.00013129508870735052,
+      "ci95": [
+        0.049604,
+        0.164681
+      ],
+      "mde80": 0.082246,
+      "cohen_d": 0.3449,
+      "wins": 12,
+      "losses": 0,
+      "ties": 100,
+      "sesoi": 0.06,
+      "supported": true,
+      "p_holm": 0.00039388526612205155,
+      "supported_holm": true
+    },
+    "H2_G2_PROOFLOOP_gt_G1": {
+      "n": 112,
+      "mean_a": 0.303571,
+      "mean_b": 0.25,
+      "mean_diff": 0.053571,
+      "sd": 0.226182,
+      "se": 0.021372,
+      "t": 2.5066,
+      "p_one_sided": 0.006095013480365008,
+      "ci95": [
+        0.011683,
+        0.09546
+      ],
+      "mde80": 0.059876,
+      "cohen_d": 0.2369,
+      "wins": 6,
+      "losses": 0,
+      "ties": 106,
+      "sesoi": 0.06,
+      "supported": false,
+      "p_holm": 0.012190026960730016,
+      "supported_holm": false
+    },
+    "H3_G3_KEYSTONE_gt_G2": {
+      "n": 112,
+      "mean_a": 0.75,
+      "mean_b": 0.303571,
+      "mean_diff": 0.446429,
+      "sd": 0.499356,
+      "se": 0.047185,
+      "t": 9.4613,
+      "p_one_sided": 0.0,
+      "ci95": [
+        0.353948,
+        0.538909
+      ],
+      "mde80": 0.132192,
+      "cohen_d": 0.894,
+      "wins": 50,
+      "losses": 0,
+      "ties": 62,
+      "sesoi": 0.06,
+      "supported": true,
+      "p_holm": 0.0,
+      "supported_holm": true
+    },
+    "H4_G4_SUPREME_gt_G3": {
+      "n": 112,
+      "mean_a": 0.928571,
+      "mean_b": 0.75,
+      "mean_diff": 0.178571,
+      "sd": 0.384714,
+      "se": 0.036352,
+      "t": 4.9123,
+      "p_one_sided": 4.501308703552809e-07,
+      "ci95": [
+        0.107323,
+        0.24982
+      ],
+      "mde80": 0.101843,
+      "cohen_d": 0.4642,
+      "wins": 20,
+      "losses": 0,
+      "ties": 92,
+      "sesoi": 0.06,
+      "supported": true,
+      "p_holm": 1.8005234814211235e-06,
+      "supported_holm": true
+    },
+    "H5_G4_OOD_gt_G3_OOD": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.375,
+      "mean_diff": 0.625,
+      "sd": 0.491869,
+      "se": 0.086951,
+      "t": 7.188,
+      "p_one_sided": 3.2884805989397137e-13,
+      "ci95": [
+        0.454579,
+        0.795421
+      ],
+      "mde80": 0.243601,
+      "cohen_d": 1.2707,
+      "wins": 20,
+      "losses": 0,
+      "ties": 12,
+      "sesoi": 0.25,
+      "supported": true,
+      "p_holm": 1.6442402994698568e-12,
+      "supported_holm": true
+    },
+    "H6_G4_gt_G0_MATCHED_4X": {
+      "n": 112,
+      "mean_a": 0.928571,
+      "mean_b": 0.142857,
+      "mean_diff": 0.785714,
+      "sd": 0.41217,
+      "se": 0.038946,
+      "t": 20.1742,
+      "p_one_sided": 0.0,
+      "ci95": [
+        0.709381,
+        0.862048
+      ],
+      "mde80": 0.109112,
+      "cohen_d": 1.9063,
+      "wins": 88,
+      "losses": 0,
+      "ties": 24,
+      "sesoi": 0.25,
+      "supported": true,
+      "p_holm": 0.0,
+      "supported_holm": true
+    },
+    "H7_G4_EXECS_lt_G3_EXECS": {
+      "n": 112,
+      "mean_a": 1.232143,
+      "mean_b": 1.357143,
+      "mean_diff": -0.125,
+      "sd": 0.382618,
+      "se": 0.036154,
+      "t": -3.4574,
+      "p_one_sided": 0.9997273265539642,
+      "ci95": [
+        -0.195861,
+        -0.054139
+      ],
+      "mde80": 0.101288,
+      "cohen_d": -0.3267,
+      "wins": 2,
+      "losses": 16,
+      "ties": 94,
+      "sesoi": 0.15,
+      "supported": false,
+      "p_holm": 0.9997273265539642,
+      "supported_holm": false
+    }
+  },
+  "hypotheses_supported": 5,
+  "hypotheses_total": 7,
+  "model_calls": 0,
+  "api_usd": 0.0,
+  "external_reproductions": 0,
+  "rows_sha256": "4f9158f94355578fa0b4d81c5bdff21c188c1d71f256b1113991f66f84f8a84e",
+  "prereg_sha256": "45019b55e415cc41fb1aa290d32c39d500abf18d8484e8ba08a44de44369baf0",
+  "entity": "FIRME AI CORPORATION"
+}

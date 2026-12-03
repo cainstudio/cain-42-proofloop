@@ -1,0 +1,106 @@
+{
+  "schema": "cain42.governed_execution.v1",
+  "study": "KSR-3",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "policy": "NO AUTHORIZATION -> NO EXECUTION",
+  "memory_grants_authority": false,
+  "public_key_hex": "abb08ee9f2a9c290b2acceb2206187d492494bfb6194dd5bb623ac449da49aeb",
+  "entry_count": 5,
+  "chain_head": "d2e16ae59923e30734958ab87caf1868432ca272e5b7bc730f816eb803284f37",
+  "entries": [
+    {
+      "seq": 1,
+      "study": "KSR-3",
+      "ts": "2026-12-01T17:25:53Z",
+      "stage": "PREREGISTER",
+      "action": "freeze_ksr3_unified_trinity",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "prereg_sha256": "45019b55e415cc41fb1aa290d32c39d500abf18d8484e8ba08a44de44369baf0"
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "a20ebac95eaae9071dd7c58098d4f7edde82eff1581baef127ff08dfed30c4a1",
+      "signature_hex": "fb7c95464351dff417106bc7a224ca9b1eeca2837e869159113ed02c12c2a98942cb2005f6fc0ba38fe2fdef855d343c14a11079258a6f4715faf11344aad40e"
+    },
+    {
+      "seq": 2,
+      "study": "KSR-3",
+      "ts": "2026-12-01T17:25:59Z",
+      "stage": "EXECUTE",
+      "action": "ksr3_salt:ksr3-trinity-alpha-2026-12-01",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "G0_VISIBLE_ONLY": 0.1429,
+        "G0_MATCHED_4X": 0.1429,
+        "G1_FALSEWORK": 0.25,
+        "G2_FALSEWORK_PROOFLOOP": 0.3036,
+        "G3_TRINITY_KEYSTONE": 0.75,
+        "G4_SUPREME_EVOLVED_RSI": 0.9286
+      },
+      "prev_hash": "a20ebac95eaae9071dd7c58098d4f7edde82eff1581baef127ff08dfed30c4a1",
+      "entry_hash": "70afd61167826e11521ef80f5144da3c8c29f384613923c9a435033fb6f5c085",
+      "signature_hex": "db3b01417d5d1d2fe34e440b4bccba899a9a3cda3af27f4c5d3cb1ee8a5ba2e29a230e49b1fe9d648398d2a91d8d1c15167ce0ac6364c273ba7f63fe4dc3120d"
+    },
+    {
+      "seq": 3,
+      "study": "KSR-3",
+      "ts": "2026-12-01T17:26:05Z",
+      "stage": "EXECUTE",
+      "action": "ksr3_salt:ksr3-trinity-beta-2026-12-01",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "G0_VISIBLE_ONLY": 0.1429,
+        "G0_MATCHED_4X": 0.1429,
+        "G1_FALSEWORK": 0.25,
+        "G2_FALSEWORK_PROOFLOOP": 0.3036,
+        "G3_TRINITY_KEYSTONE": 0.75,
+        "G4_SUPREME_EVOLVED_RSI": 0.9286
+      },
+      "prev_hash": "70afd61167826e11521ef80f5144da3c8c29f384613923c9a435033fb6f5c085",
+      "entry_hash": "78055cd5ddab1c252adee4e900fe83f0a3a94eadb69eefe01b4b9c91c5449933",
+      "signature_hex": "4dcd5fa7255c81220be9d379597c242cbe22a1607e5cec29dae37363fdfa3689026dbe842d439cac8fe33ff162210a13bd59a5365b48444c5af12b36877cdd09"
+    },
+    {
+      "seq": 4,
+      "study": "KSR-3",
+      "ts": "2026-12-01T17:26:22Z",
+      "stage": "AUDIT",
+      "action": "live_repo_dogfood",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "files": 26,
+        "fw_hi": 2,
+        "pl_hi": 6
+      },
+      "prev_hash": "78055cd5ddab1c252adee4e900fe83f0a3a94eadb69eefe01b4b9c91c5449933",
+      "entry_hash": "11b4fec1d5b5f2261a302dfb3e939cd6fc7e717e64d7480c363256348c0e5b5d",
+      "signature_hex": "60c7456b53b3af09cc1663244f8d9eb7a04d883b6d2e2c3ab99cd97ef3be57146c05e4441b783efe4a361c285d76c0d5d9377392208c2c833144aafd19f85000"
+    },
+    {
+      "seq": 5,
+      "study": "KSR-3",
+      "ts": "2026-12-01T17:26:22Z",
+      "stage": "VERIFY",
+      "action": "finalize_ksr3",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "verdict": "PARTIAL",
+        "supported": 5
+      },
+      "prev_hash": "11b4fec1d5b5f2261a302dfb3e939cd6fc7e717e64d7480c363256348c0e5b5d",
+      "entry_hash": "d2e16ae59923e30734958ab87caf1868432ca272e5b7bc730f816eb803284f37",
+      "signature_hex": "fe5da023b9773cb98e990d83929c24441f98a02ca67cbbb2ce96af6043818f5c1e2d731b157ba76d29853719b5d9252be274d995b9b3bf18c5404f3327518006"
+    }
+  ]
+}

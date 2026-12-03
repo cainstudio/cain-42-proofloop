@@ -1,0 +1,32 @@
+# PROOFLOOP — find the bug, prove it, sign it
+
+**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+
+PROOFLOOP is CAIN-42's closed proof loop for agent and MCP codebases. It works in five steps:
+
+- **Detect:** FALSEWORK runs deterministic rules.
+- **Act:** a frontier model, a human or CI writes the fix.
+- **Guard:** the KEYSTONE fix-safety gate checks the fix.
+- **Prove:** an independent witness test must fail on the old code and pass on the new.
+- **Sign and anchor:** the record is signed and anchored in the CAIN-42 PBFT quorum, then exported with an offline verifier.
+
+Competitors hand you a diff and say "trust me". PROOFLOOP hands you a record anyone can re-check.
+
+| Evidence | Measured |
+|---|---|
+| `evidence/proofloop-fresh-eval` | Blind-labelled run over **17 serious findings in real public agent/MCP repos never used for tuning**: **8 real bugs**, 1 plausible, 8 false alarms. Precision **0.529**, real-bug recall **1.0**. The AI triage layer removed **0 of 8** false alarms and wrongly demoted **0** real bugs. Signed, and the verifier recomputes every count. |
+| `evidence/proofloop-live-2026-11-15` | Live signed loop records + findings bound to the signed record |
+| `evidence/proofloop-seal` | Signed tree heads (STH) and an inclusion proof for the PROOFLOOP/KEYSTONE logs |
+| `evidence/ksr3-proofloop-falsework-keystone-rsi-2026-12-01` | Preregistered 5-generation FALSEWORK → PROOFLOOP → KEYSTONE loop: solved rate **0.143 → 0.929** at matched 4× compute (+0.786, CI excludes 0), out-of-distribution **0.375 → 1.0**. **PARTIAL: 5/7 hypotheses**; the efficiency hypothesis failed and is published. |
+| `evidence/proofloop-bounty` | Public bounty record + verifier |
+| `verifiers/` | The standalone verifiers served at cainstudio.online |
+
+
+## Verify, don't trust
+
+Everything under `evidence/` is a signed record: Ed25519 signatures, SHA-256 hashes, Merkle roots, and PBFT quorum receipts where noted. Each folder ships its own standalone verifier (`verify_*.py`), which needs only the standard library plus `pip install cryptography` and imports no CAIN code. **Pin keys from the issuer** (`https://cainstudio.online/keystone/public-key`, `/.well-known/cain-keys.json`), never from the bundle itself.
+
+## What this repo is not
+
+This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.

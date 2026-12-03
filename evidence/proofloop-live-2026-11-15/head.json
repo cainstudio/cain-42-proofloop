@@ -1,0 +1,15 @@
+{
+  "count": 1,
+  "first_prev_record_hash": "41a017e5da69c0e3cfb07320a04b4dbc062705b96de387524f0aa0d9ca28e126",
+  "first_sequence": 0,
+  "head_hash": "1c9e9d65bcf2a44eccd8905620d9d7f2c857c1bb1b64e99f5113877a4ac81473",
+  "issued_at": "2026-11-15T15:36:31Z",
+  "key_fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d",
+  "last_sequence": 0,
+  "record_hashes": [
+    "ab67e4f02430f5589d9b2f5e93f1af7c13c6e7870ba90a6dd2ab4c2ea69e6d11"
+  ],
+  "schema": "cain42.keystone.bundle-head.v1",
+  "signature_b64": "+QK2rhf1DABRtIiVheBRscoaMX40F8oYZznJiZk+4lFuFLtg3VYhn2zmXl6fip1Xi7N6rMTJVAjWrGg58rLOCg==",
+  "title": "PROOFLOOP LIVE evidence 2026-11-15"
+}

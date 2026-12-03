@@ -1,0 +1,11 @@
+{
+  "schema": "cain42.source_provenance.v1",
+  "study": "KSR-3",
+  "source_sha256": {
+    "ksr3_unified_trinity.py": "efdde5b6caf296b787cbcda6f9665a0944505cfa262b1fdb547cc7a61f0cb8b1",
+    "falsework_engine.py": "b281822eae8804fe459de15ee091484070ecba538afd0ff7a20c2696d46e690c",
+    "proofloop_vuln_static.py": "8b91394870173005aca3a06536a3f237d7311eae709bbfd2be8d08cc16a26f69",
+    "keystone_guard.py": "6193f3bb79ce73899b9e631f5db79bdda5f02fb6fcaef99c408192963198f8e9",
+    "keystone_ci.py": "2dd122c08b0dff386f5a2eb34b4d42430cdd3c38d059559b30176b62b3ee848c"
+  }
+}

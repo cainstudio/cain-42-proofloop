@@ -1,0 +1,1101 @@
+{
+  "bundle_files_sha256": {
+    "feed.json": "d98a74dc4483c84d1b1af29da685c5887209a6dcebd5ef965346ad17e312d05f",
+    "latest-records.json": "385a69123973cc3ae8a4ade4d85b04209df8828e4a8df7615b6076a531c9af22",
+    "metrics.json": "a8e8a8f28fadefa8afa7822b9fd48d1f6ecc4b525bb4838fdd4dddb52fa4ab74",
+    "status.json": "7375438a078ea42578ee85b7278730a561026c14ee374891a86779de09e7a63a"
+  },
+  "feed": {
+    "runs": [
+      {
+        "at": "2026-11-15T15:36:14Z",
+        "attacked": null,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": null,
+        "findings": null,
+        "kind": "ai_fix",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "0120c78cd6455cde4eaa944a12e5bb696886b3d468cee6305c81fdb938543c76",
+        "run_id": "pl-fix-bc83b17caff4b001",
+        "sample_id": "py-cmd",
+        "sequence": 24,
+        "verdict": "FIX_HOLDS"
+      },
+      {
+        "at": "2026-11-15T15:26:51Z",
+        "attacked": 1,
+        "checks": [
+          "sql_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "java",
+        "origin": "sample",
+        "record_hash": "38d419194e2ed0f9813f839213a2740adeb680e78ff5085d463e7abc99a5a069",
+        "run_id": "pl-live-d0b45aa07246904e",
+        "sample_id": "java-sql",
+        "sequence": 23,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T15:12:43Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "go",
+        "origin": "sample",
+        "record_hash": "a09bd11a8e50e555faa1b8021ad0ff90f5a9ee0d68e5c1c01bdc8dc3e5f09155",
+        "run_id": "pl-live-9489a598ffd07e15",
+        "sample_id": "go-cmd",
+        "sequence": 22,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T15:07:35Z",
+        "attacked": null,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": null,
+        "findings": null,
+        "kind": "ai_fix",
+        "language": "javascript",
+        "origin": "sample",
+        "record_hash": "dd9be1131e654c1bc9f0133fe3208ce87bcd912054fc540971a4e5bb2c3b2081",
+        "run_id": "pl-fix-d7be2df017b96539",
+        "sample_id": "js-cmd",
+        "sequence": 21,
+        "verdict": "FIX_FAILS"
+      },
+      {
+        "at": "2026-11-15T15:05:02Z",
+        "attacked": 1,
+        "checks": [
+          "ssrf"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "typescript",
+        "origin": "sample",
+        "record_hash": "50aefa3e83a66515e4fbbaf7b7febd7fa09ae0d77c345294360a5b495d5c4b69",
+        "run_id": "pl-live-af0efb8e6ca2d0af",
+        "sample_id": "ts-ssrf",
+        "sequence": 20,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T15:04:35Z",
+        "attacked": null,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": null,
+        "findings": null,
+        "kind": "ai_fix",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "a056dd2c246b0d6be7ae558c16cfc29ce1976d83d06597f28887c8556950b150",
+        "run_id": "pl-fix-1b0a7f3155108d74",
+        "sample_id": "py-cmd",
+        "sequence": 19,
+        "verdict": "FIX_HOLDS"
+      },
+      {
+        "at": "2026-11-15T14:58:45Z",
+        "attacked": null,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": null,
+        "findings": null,
+        "kind": "ai_fix",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "c8c12cab916ae7e961d9748fb4ea0c96c4505a8c88c7458c7965bec072ffc2fd",
+        "run_id": "pl-fix-757c0f190bebfc8f",
+        "sample_id": "py-cmd",
+        "sequence": 18,
+        "verdict": "FIX_HOLDS"
+      },
+      {
+        "at": "2026-11-15T14:56:22Z",
+        "attacked": null,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": null,
+        "findings": null,
+        "kind": "ai_fix",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "c525f6111eab253b723aa828d2500842993ab0a9d1852b6f75fddfc8a144b1c7",
+        "run_id": "pl-fix-18fec27c406c52a1",
+        "sample_id": "py-cmd",
+        "sequence": 17,
+        "verdict": "UNPROVEN"
+      },
+      {
+        "at": "2026-11-15T14:55:05Z",
+        "attacked": null,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": null,
+        "findings": null,
+        "kind": "ai_fix",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "d1bcd2ff87e61e9d2d5894c91106ffb2352ec2dc3eeb4bfbe4f4047f1208315e",
+        "run_id": "pl-fix-72e6bee16977ca55",
+        "sample_id": "py-cmd",
+        "sequence": 16,
+        "verdict": "UNPROVEN"
+      },
+      {
+        "at": "2026-11-15T14:33:49Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "javascript",
+        "origin": "sample",
+        "record_hash": "714ba369bf7827cdf9fd4191538e3802eccf62a237df286bf2b7ac8562661f6c",
+        "run_id": "pl-live-424bca1887fbdbdb",
+        "sample_id": "js-cmd",
+        "sequence": 15,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:31:07Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "go",
+        "origin": "sample",
+        "record_hash": "8646ca7c2508bfc480f8a9b64cc946bb01a4f266cd94bf57b03a122e4dbfe7ee",
+        "run_id": "pl-live-ee6cad620a8a14da",
+        "sample_id": "go-cmd",
+        "sequence": 14,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:29:40Z",
+        "attacked": 1,
+        "checks": [
+          "ssrf"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "typescript",
+        "origin": "sample",
+        "record_hash": "f4393d20b6722e1339e70254fd8dd6ba431e77a3582e97a9f3121c56e7ac6133",
+        "run_id": "pl-live-153650a79f5c36cf",
+        "sample_id": "ts-ssrf",
+        "sequence": 13,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:29:38Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "javascript",
+        "origin": "sample",
+        "record_hash": "ec23c42c552bd5e46eceaef97d7528263095939dc30d6a2f13d8dd9a9a862349",
+        "run_id": "pl-live-a43993e80c793830",
+        "sample_id": "js-cmd",
+        "sequence": 12,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:29:35Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "3cb7e9805324aa37ca0cb9a8934f2ea8efec20ba5ccb364b499513870daaea2c",
+        "run_id": "pl-live-87ce85ae15c88b24",
+        "sample_id": "py-cmd",
+        "sequence": 11,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:25:07Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "go",
+        "origin": "sample",
+        "record_hash": "0c90494e2a05ab7f285346c2daf5c665f3ff1b1d586f42f2f9b98a982dec4e2a",
+        "run_id": "pl-live-dcd0d0be60c3ac21",
+        "sample_id": "go-cmd",
+        "sequence": 10,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:24:16Z",
+        "attacked": 1,
+        "checks": [
+          "ssrf"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "typescript",
+        "origin": "sample",
+        "record_hash": "e6aef925dca539e741fc6b8bbc8357c267c110566ec2ece250e748cb47ec1064",
+        "run_id": "pl-live-4d60cd0d82397563",
+        "sample_id": "ts-ssrf",
+        "sequence": 9,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:24:14Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "javascript",
+        "origin": "sample",
+        "record_hash": "4c4bbb0f87ca72d3f103bce690c92242534fe6613e02605c254814e1091921f5",
+        "run_id": "pl-live-88839ff4177a5920",
+        "sample_id": "js-cmd",
+        "sequence": 8,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:24:12Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "07a9a1c1d57ca99b1bb831a8efe95975c0588bc94d729c01632f13601871e1dd",
+        "run_id": "pl-live-ef435b8e46a1bf13",
+        "sample_id": "py-cmd",
+        "sequence": 7,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-15T14:23:34Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "python",
+        "origin": "sample",
+        "record_hash": "5ce9774ac91e31bfa36f40ba952efbf0d12e2c6bf739c5b1a0ed24733602a401",
+        "run_id": "pl-live-e3c6f13640d1eda2",
+        "sample_id": "py-cmd",
+        "sequence": 6,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-10T01:15:13Z",
+        "attacked": 1,
+        "checks": [
+          "buffer_overflow"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "cpp",
+        "origin": "sample",
+        "record_hash": "455529ab399770d1224db724ae38b0c4620b065e186a832621bbb491cda318a2",
+        "run_id": "pl-live-b72938bef9c51930",
+        "sample_id": "cpp-fuzz",
+        "sequence": 5,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-10T01:15:10Z",
+        "attacked": 1,
+        "checks": [
+          "format_string"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "c",
+        "origin": "sample",
+        "record_hash": "86e21b5149869f35026536a8ef75794926ef7e2e1b8b6bc87cd42709d3b91e2b",
+        "run_id": "pl-live-3a9fc6023f083c17",
+        "sample_id": "c-format",
+        "sequence": 4,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-10T01:15:07Z",
+        "attacked": 1,
+        "checks": [
+          "buffer_overflow"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "c",
+        "origin": "sample",
+        "record_hash": "0e1926ac222725bd595e5c33fce4a0f10c6c3ed477b555f0348c4da4bb9d496d",
+        "run_id": "pl-live-ef3c7bfdec74131b",
+        "sample_id": "c-overflow",
+        "sequence": 3,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-10T00:35:34Z",
+        "attacked": 1,
+        "checks": [
+          "command_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "go",
+        "origin": "sample",
+        "record_hash": "3126a040a52b14409196c42da406d51593ab542dd82438b021ed44c8dbe0fc34",
+        "run_id": "pl-live-32b77e2eb4301f57",
+        "sample_id": "go-cmd",
+        "sequence": 2,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-10T00:34:38Z",
+        "attacked": 1,
+        "checks": [
+          "ssrf"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "typescript",
+        "origin": "sample",
+        "record_hash": "1e294a516c450cf10808f23361f75440af9d1865374eddc89406c8b7e803ba2d",
+        "run_id": "pl-live-e121adf506456ab7",
+        "sample_id": "ts-ssrf",
+        "sequence": 1,
+        "verdict": "EXPLOIT_CONFIRMED"
+      },
+      {
+        "at": "2026-11-10T00:34:37Z",
+        "attacked": 1,
+        "checks": [
+          "sql_injection"
+        ],
+        "confirmed": 1,
+        "findings": 1,
+        "kind": "attack",
+        "language": "java",
+        "origin": "sample",
+        "record_hash": "ba367210c70fa8b49e2499b6b7ac36ebbed31fce02fea9e2ff2940b16d344921",
+        "run_id": "pl-live-6959977236eadcff",
+        "sample_id": "java-sql",
+        "sequence": 0,
+        "verdict": "EXPLOIT_CONFIRMED"
+      }
+    ]
+  },
+  "generated_at": "2026-11-15T15:36:31Z",
+  "key_fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d",
+  "latest": [
+    {
+      "at": "2026-11-15T15:36:14Z",
+      "attacked": null,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": null,
+      "findings": null,
+      "kind": "ai_fix",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "0120c78cd6455cde4eaa944a12e5bb696886b3d468cee6305c81fdb938543c76",
+      "run_id": "pl-fix-bc83b17caff4b001",
+      "sample_id": "py-cmd",
+      "sequence": 24,
+      "verdict": "FIX_HOLDS",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-fix-bc83b17caff4b001",
+        "sequence": 24,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T15:26:51Z",
+      "attacked": 1,
+      "checks": [
+        "sql_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "java",
+      "origin": "sample",
+      "record_hash": "38d419194e2ed0f9813f839213a2740adeb680e78ff5085d463e7abc99a5a069",
+      "run_id": "pl-live-d0b45aa07246904e",
+      "sample_id": "java-sql",
+      "sequence": 23,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-d0b45aa07246904e",
+        "sequence": 23,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T15:12:43Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "go",
+      "origin": "sample",
+      "record_hash": "a09bd11a8e50e555faa1b8021ad0ff90f5a9ee0d68e5c1c01bdc8dc3e5f09155",
+      "run_id": "pl-live-9489a598ffd07e15",
+      "sample_id": "go-cmd",
+      "sequence": 22,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-9489a598ffd07e15",
+        "sequence": 22,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T15:07:35Z",
+      "attacked": null,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": null,
+      "findings": null,
+      "kind": "ai_fix",
+      "language": "javascript",
+      "origin": "sample",
+      "record_hash": "dd9be1131e654c1bc9f0133fe3208ce87bcd912054fc540971a4e5bb2c3b2081",
+      "run_id": "pl-fix-d7be2df017b96539",
+      "sample_id": "js-cmd",
+      "sequence": 21,
+      "verdict": "FIX_FAILS",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-fix-d7be2df017b96539",
+        "sequence": 21,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T15:05:02Z",
+      "attacked": 1,
+      "checks": [
+        "ssrf"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "typescript",
+      "origin": "sample",
+      "record_hash": "50aefa3e83a66515e4fbbaf7b7febd7fa09ae0d77c345294360a5b495d5c4b69",
+      "run_id": "pl-live-af0efb8e6ca2d0af",
+      "sample_id": "ts-ssrf",
+      "sequence": 20,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-af0efb8e6ca2d0af",
+        "sequence": 20,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T15:04:35Z",
+      "attacked": null,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": null,
+      "findings": null,
+      "kind": "ai_fix",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "a056dd2c246b0d6be7ae558c16cfc29ce1976d83d06597f28887c8556950b150",
+      "run_id": "pl-fix-1b0a7f3155108d74",
+      "sample_id": "py-cmd",
+      "sequence": 19,
+      "verdict": "FIX_HOLDS",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-fix-1b0a7f3155108d74",
+        "sequence": 19,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:58:45Z",
+      "attacked": null,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": null,
+      "findings": null,
+      "kind": "ai_fix",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "c8c12cab916ae7e961d9748fb4ea0c96c4505a8c88c7458c7965bec072ffc2fd",
+      "run_id": "pl-fix-757c0f190bebfc8f",
+      "sample_id": "py-cmd",
+      "sequence": 18,
+      "verdict": "FIX_HOLDS",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-fix-757c0f190bebfc8f",
+        "sequence": 18,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:56:22Z",
+      "attacked": null,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": null,
+      "findings": null,
+      "kind": "ai_fix",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "c525f6111eab253b723aa828d2500842993ab0a9d1852b6f75fddfc8a144b1c7",
+      "run_id": "pl-fix-18fec27c406c52a1",
+      "sample_id": "py-cmd",
+      "sequence": 17,
+      "verdict": "UNPROVEN",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-fix-18fec27c406c52a1",
+        "sequence": 17,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:55:05Z",
+      "attacked": null,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": null,
+      "findings": null,
+      "kind": "ai_fix",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "d1bcd2ff87e61e9d2d5894c91106ffb2352ec2dc3eeb4bfbe4f4047f1208315e",
+      "run_id": "pl-fix-72e6bee16977ca55",
+      "sample_id": "py-cmd",
+      "sequence": 16,
+      "verdict": "UNPROVEN",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-fix-72e6bee16977ca55",
+        "sequence": 16,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:33:49Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "javascript",
+      "origin": "sample",
+      "record_hash": "714ba369bf7827cdf9fd4191538e3802eccf62a237df286bf2b7ac8562661f6c",
+      "run_id": "pl-live-424bca1887fbdbdb",
+      "sample_id": "js-cmd",
+      "sequence": 15,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-424bca1887fbdbdb",
+        "sequence": 15,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:31:07Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "go",
+      "origin": "sample",
+      "record_hash": "8646ca7c2508bfc480f8a9b64cc946bb01a4f266cd94bf57b03a122e4dbfe7ee",
+      "run_id": "pl-live-ee6cad620a8a14da",
+      "sample_id": "go-cmd",
+      "sequence": 14,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-ee6cad620a8a14da",
+        "sequence": 14,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:29:40Z",
+      "attacked": 1,
+      "checks": [
+        "ssrf"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "typescript",
+      "origin": "sample",
+      "record_hash": "f4393d20b6722e1339e70254fd8dd6ba431e77a3582e97a9f3121c56e7ac6133",
+      "run_id": "pl-live-153650a79f5c36cf",
+      "sample_id": "ts-ssrf",
+      "sequence": 13,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-153650a79f5c36cf",
+        "sequence": 13,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:29:38Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "javascript",
+      "origin": "sample",
+      "record_hash": "ec23c42c552bd5e46eceaef97d7528263095939dc30d6a2f13d8dd9a9a862349",
+      "run_id": "pl-live-a43993e80c793830",
+      "sample_id": "js-cmd",
+      "sequence": 12,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-a43993e80c793830",
+        "sequence": 12,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:29:35Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "3cb7e9805324aa37ca0cb9a8934f2ea8efec20ba5ccb364b499513870daaea2c",
+      "run_id": "pl-live-87ce85ae15c88b24",
+      "sample_id": "py-cmd",
+      "sequence": 11,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-87ce85ae15c88b24",
+        "sequence": 11,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:25:07Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "go",
+      "origin": "sample",
+      "record_hash": "0c90494e2a05ab7f285346c2daf5c665f3ff1b1d586f42f2f9b98a982dec4e2a",
+      "run_id": "pl-live-dcd0d0be60c3ac21",
+      "sample_id": "go-cmd",
+      "sequence": 10,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-dcd0d0be60c3ac21",
+        "sequence": 10,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:24:16Z",
+      "attacked": 1,
+      "checks": [
+        "ssrf"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "typescript",
+      "origin": "sample",
+      "record_hash": "e6aef925dca539e741fc6b8bbc8357c267c110566ec2ece250e748cb47ec1064",
+      "run_id": "pl-live-4d60cd0d82397563",
+      "sample_id": "ts-ssrf",
+      "sequence": 9,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-4d60cd0d82397563",
+        "sequence": 9,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:24:14Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "javascript",
+      "origin": "sample",
+      "record_hash": "4c4bbb0f87ca72d3f103bce690c92242534fe6613e02605c254814e1091921f5",
+      "run_id": "pl-live-88839ff4177a5920",
+      "sample_id": "js-cmd",
+      "sequence": 8,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-88839ff4177a5920",
+        "sequence": 8,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:24:12Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "07a9a1c1d57ca99b1bb831a8efe95975c0588bc94d729c01632f13601871e1dd",
+      "run_id": "pl-live-ef435b8e46a1bf13",
+      "sample_id": "py-cmd",
+      "sequence": 7,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-ef435b8e46a1bf13",
+        "sequence": 7,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-15T14:23:34Z",
+      "attacked": 1,
+      "checks": [
+        "command_injection"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "python",
+      "origin": "sample",
+      "record_hash": "5ce9774ac91e31bfa36f40ba952efbf0d12e2c6bf739c5b1a0ed24733602a401",
+      "run_id": "pl-live-e3c6f13640d1eda2",
+      "sample_id": "py-cmd",
+      "sequence": 6,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-e3c6f13640d1eda2",
+        "sequence": 6,
+        "valid": true
+      }
+    },
+    {
+      "at": "2026-11-10T01:15:13Z",
+      "attacked": 1,
+      "checks": [
+        "buffer_overflow"
+      ],
+      "confirmed": 1,
+      "findings": 1,
+      "kind": "attack",
+      "language": "cpp",
+      "origin": "sample",
+      "record_hash": "455529ab399770d1224db724ae38b0c4620b065e186a832621bbb491cda318a2",
+      "run_id": "pl-live-b72938bef9c51930",
+      "sample_id": "cpp-fuzz",
+      "sequence": 5,
+      "verdict": "EXPLOIT_CONFIRMED",
+      "verify": {
+        "problems": [],
+        "run_id": "pl-live-b72938bef9c51930",
+        "sequence": 5,
+        "valid": true
+      }
+    }
+  ],
+  "metrics": {
+    "ai_fixes": {
+      "FIX_FAILS": 1,
+      "FIX_HOLDS": 2,
+      "UNPROVEN": 2,
+      "total": 5
+    },
+    "by_check": {
+      "buffer_overflow": {
+        "attacked": 2,
+        "confirmed": 2
+      },
+      "command_injection": {
+        "attacked": 10,
+        "confirmed": 10
+      },
+      "format_string": {
+        "attacked": 1,
+        "confirmed": 1
+      },
+      "sql_injection": {
+        "attacked": 2,
+        "confirmed": 2
+      },
+      "ssrf": {
+        "attacked": 4,
+        "confirmed": 4
+      }
+    },
+    "by_language": {
+      "c": {
+        "attacked": 2,
+        "confirm_rate": 1.0,
+        "confirmed": 2,
+        "findings": 2,
+        "median_scan_ms": 101,
+        "median_total_ms": 1709,
+        "median_witness_ms": 1607,
+        "runs": 2,
+        "timed_runs": 2
+      },
+      "cpp": {
+        "attacked": 1,
+        "confirm_rate": 1.0,
+        "confirmed": 1,
+        "findings": 1,
+        "median_scan_ms": 84,
+        "median_total_ms": 1795,
+        "median_witness_ms": 1710,
+        "runs": 1,
+        "timed_runs": 1
+      },
+      "go": {
+        "attacked": 4,
+        "confirm_rate": 1.0,
+        "confirmed": 4,
+        "findings": 4,
+        "median_scan_ms": 84,
+        "median_total_ms": 59782,
+        "median_witness_ms": 59424,
+        "runs": 4,
+        "timed_runs": 4
+      },
+      "java": {
+        "attacked": 2,
+        "confirm_rate": 1.0,
+        "confirmed": 2,
+        "findings": 2,
+        "median_scan_ms": 69,
+        "median_total_ms": 1667,
+        "median_witness_ms": 1600,
+        "runs": 2,
+        "timed_runs": 2
+      },
+      "javascript": {
+        "attacked": 3,
+        "confirm_rate": 1.0,
+        "confirmed": 3,
+        "findings": 3,
+        "median_scan_ms": 263,
+        "median_total_ms": 1714,
+        "median_witness_ms": 1478,
+        "runs": 3,
+        "timed_runs": 3
+      },
+      "python": {
+        "attacked": 3,
+        "confirm_rate": 1.0,
+        "confirmed": 3,
+        "findings": 3,
+        "median_scan_ms": 286,
+        "median_total_ms": 727,
+        "median_witness_ms": 439,
+        "runs": 3,
+        "timed_runs": 3
+      },
+      "typescript": {
+        "attacked": 4,
+        "confirm_rate": 1.0,
+        "confirmed": 4,
+        "findings": 4,
+        "median_scan_ms": 212,
+        "median_total_ms": 1050,
+        "median_witness_ms": 823,
+        "runs": 4,
+        "timed_runs": 4
+      }
+    },
+    "caveat": "counts every run, including the curated samples, which are written to be exploitable; this measures the live system, not precision on real-world code",
+    "records": 25,
+    "reference_fixes": {
+      "FIX_FAILS": 0,
+      "FIX_HOLDS": 1,
+      "UNPROVEN": 0,
+      "total": 1
+    },
+    "schema": "cain42.proofloop.live.metrics.v1"
+  },
+  "schema": "cain42.proofloop.live.evidence.v1",
+  "status": {
+    "ai": {
+      "last_attempt": null,
+      "live_flag": true,
+      "model": "claude-opus-5-5"
+    },
+    "all_time": {
+      "ai_fixes": 5,
+      "ai_fixes_holding": 2,
+      "ai_fixes_unproven": 2,
+      "confirmed": 19,
+      "fixes": 6,
+      "fixes_failing": 1,
+      "fixes_holding": 3,
+      "fixes_unproven": 2,
+      "language_count": 7,
+      "languages": [
+        "c",
+        "cpp",
+        "go",
+        "java",
+        "javascript",
+        "python",
+        "typescript"
+      ],
+      "last_run": {
+        "at": "2026-11-15T15:36:14Z",
+        "language": "python",
+        "origin": "sample",
+        "run_id": "pl-fix-bc83b17caff4b001",
+        "verdict": "FIX_HOLDS"
+      },
+      "reference_fixes": 1,
+      "reference_fixes_holding": 1,
+      "runs": 19,
+      "sample_runs": 19,
+      "visitor_runs": 0
+    },
+    "key_fingerprint": "SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d",
+    "limits": {
+      "ai_fixes_per_hour": 2,
+      "codebase_max_bytes": 3145728,
+      "codebase_max_files": 400,
+      "codebase_scans_per_hour": 3,
+      "daily_ai_fixes": 25,
+      "daily_runs": 400,
+      "evolve_runs_per_hour": 1,
+      "max_code_bytes": 20000,
+      "sample_runs_per_hour": 20,
+      "sandbox": "systemd scope MemoryMax=2G TasksMax=128 CPUQuota=200% RuntimeMaxSec=170; witnesses in bwrap, no network, read-only filesystem",
+      "visitor_runs_per_hour": 4
+    },
+    "load": [
+      12.84,
+      20.47,
+      22.73
+    ],
+    "load_limit": 40.0,
+    "now": "2026-11-15T15:36:30Z",
+    "records_total": 25,
+    "schema": "cain42.proofloop.live.status.v1",
+    "self_test": {
+      "note": "our own curated samples; customer runs are marked visitor",
+      "origin": "sample",
+      "schedule": "hourly at minute 5"
+    },
+    "today": {
+      "ai_fixes": 5,
+      "ai_fixes_holding": 2,
+      "ai_fixes_unproven": 2,
+      "confirmed": 13,
+      "fixes": 6,
+      "fixes_holding": 3,
+      "reference_fixes": 1,
+      "reference_fixes_holding": 1,
+      "runs": 13,
+      "visitor_runs": 0
+    },
+    "visitor_code_enabled": true,
+    "waiting": 0
+  }
+}

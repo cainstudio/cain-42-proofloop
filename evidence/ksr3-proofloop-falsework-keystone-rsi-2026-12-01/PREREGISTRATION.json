@@ -1,0 +1,23 @@
+{
+  "schema": "cain42.ksr3.prereg.v1",
+  "study": "KSR-3",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-01T17:25:53Z",
+  "salt_commitment": "c937aafc7aa8c06b6be5d23c27e61f7e27a33c05ed60583d8d0f57d6b4c65716",
+  "arms": [
+    "G0_VISIBLE_ONLY",
+    "G0_MATCHED_4X",
+    "G1_FALSEWORK",
+    "G2_FALSEWORK_PROOFLOOP",
+    "G3_TRINITY_KEYSTONE",
+    "G4_SUPREME_EVOLVED_RSI"
+  ],
+  "max_budget": 8,
+  "budget_4x": 32,
+  "tasks_per_salt": 56,
+  "total_paired_units": 112,
+  "sesoi_step": 0.06,
+  "sesoi_primary": 0.25,
+  "prereg_sha256": "45019b55e415cc41fb1aa290d32c39d500abf18d8484e8ba08a44de44369baf0"
+}
