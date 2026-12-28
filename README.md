@@ -1,6 +1,6 @@
 # PROOFLOOP — find the bug, prove it, sign it
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.**
 Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
 PROOFLOOP is CAIN-42's closed proof loop for agent and MCP codebases. It works in five steps:
