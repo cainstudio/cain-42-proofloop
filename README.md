@@ -43,3 +43,12 @@ Everything under `evidence/` is a signed record: Ed25519 signatures, SHA-256 has
 ## What this repo is not
 
 This repo contains evidence and verifiers, not the product implementation; that remains FIRME AI CORPORATION IP. Detectors are heuristic, results come from the same team that built the products, and there has been **no third-party audit and no external reviewer yet**. Read each folder's `LIMITATIONS`/README before quoting a number.
+
+
+## January 1, 2027 — ClawX and governed research contracts
+
+The new ClawX fixture verifies its own artifact projection without changing this historical evidence or independently evaluating it.
+
+[ClawX prototype and local reproduction](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/README.md) · [Engineering and acceptance report](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/docs/directive-007.md) · [Evidence and status registries](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/institutional/CURRENT_STATUS.json) · [GRSI draft](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/standards/GRSI-1.0.json).
+
+AGI and sustained second-order RSI are not established. RSI is experimental; Class E remains open. Governed execution remains at Level 3, not Level 4.
